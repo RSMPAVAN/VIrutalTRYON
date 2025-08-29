@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Virtual Try-On",
+  "description": "An application that uses AI to generate realistic images of you in different locations and attire. Upload or capture a photo, choose a setting, and let Gemini create the magic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
